@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <meta name="theme-color" content="#642f21">
+  <title>冬至饺子铺 · 手作一碗团圆</title>
+  <link rel="icon" href="art/dumpling.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="game/style.css">
+</head>
+<body>
+  <main id="kitchen" aria-label="冬至饺子铺，三维厨房">
+    <div id="window" aria-hidden="true">
+      <div class="snow-scene"></div><div id="flakes"></div><div class="frame"></div>
+      <div class="light left"></div><div class="light right"></div>
+    </div>
+    <canvas id="world" aria-label="在面盆和案板上按住或滑动，亲手制作饺子"></canvas>
+    <div class="shade"></div>
+    <header id="top">
+      <div class="brand"><img src="art/dumpling.svg" alt=""><h1>冬至饺子铺</h1><span>手<br>作</span></div>
+      <ol id="stages" aria-label="制作进度"></ol>
+      <div id="tools">
+        <button id="audio" class="round" title="静音" aria-label="静音"></button>
+        <button id="help" class="round" title="饺子食谱与玩法" aria-label="饺子食谱与玩法"></button>
+        <button id="settings" class="round" title="设置与暂停" aria-label="设置与暂停"></button>
+      </div>
+    </header>
+    <div id="substep" hidden></div>
+    <div id="overlay"></div>
+    <div id="guide" aria-hidden="true"></div>
+    <div id="toast" role="status" aria-live="polite"></div>
+    <section id="panel" class="paper" aria-label="当前步骤">
+      <div class="identity"><div class="heading"><span id="num"></span><h2 id="step"></h2></div><div id="hint"></div></div>
+      <div id="readout"></div>
+      <div id="actions"></div>
+    </section>
+    <div id="results" hidden></div>
+    <div id="modal" hidden><section class="paper" role="dialog" aria-modal="true" aria-labelledby="dialogTitle" id="dialog"></section></div>
+  </main>
+  <div id="cover"><img alt="" src="art/dumpling.svg"><h2>冬至饺子铺</h2><div class="simmer"></div><p>暖灶生火中…</p></div>
+  <noscript>请用启用了 JavaScript 的新版浏览器打开。</noscript>
+  <script src="lib/three.min.js"></script>
+  <script src="game/craft.js"></script>
+  <script src="game/well.js"></script>
+  <script src="game/mince.js"></script>
+  <script src="game/food.js"></script>
+  <script src="game/kitchen.js"></script>
+  <script src="game/bench.js"></script>
+  <script src="game/scene.js"></script>
+  <script src="game/sound.js"></script>
+  <script src="game/icons.js"></script>
+  <script src="game/rules.js"></script>
+  <script src="game/app.js"></script>
+</body>
+</html>
+

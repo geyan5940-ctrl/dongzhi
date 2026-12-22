@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Node.js
+node_modules/
+
+# Local tooling and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Generated promotional-film renders (large build artifacts)
+/冬至饺子铺-*.mp4
+/冬至饺子铺-宣传片封面.jpg
